@@ -2,7 +2,7 @@
 
 I build tools for working with coding agents, editing audio, and making ebooks. I study computer science at UERN in Brazil.
 
-<img src="assets/workbench.webp" alt="A graphite workbench with a browser monitor, index cards, an audio recorder, and an open book." width="100%">
+<img src="assets/pixel-workbench.gif" alt="Pixel art of a night desk with a blinking terminal, a steaming mug, and a cat resting beside a lamp." width="100%">
 
 ## Start with Glint
 
